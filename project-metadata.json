@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-vpn-conflict-diagnostics",
+  "title": "UnlimitedBD VPN Conflict Diagnostics",
+  "summary": "Find competing route prefixes and unexpected more-specific routes among explicitly labeled overlay networks, with optional Linux iproute2 JSON inventory.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Expected overlay prefix ownership and actual route entries with interface/table/metric.",
+    "outputs": "Competing routes, more-specific override candidates and missing expected routes.",
+    "limitations": "Static diagnostic only; Linux policy routing rules and actual kernel route decisions may differ. No route modification, packet capture or remote access. Live collection reads all route tables via fixed ip commands."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "vpn",
+    "routing",
+    "tailscale",
+    "wireguard",
+    "diagnostics",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Vpn",
+    "#Routing",
+    "#Tailscale",
+    "#Wireguard",
+    "#Diagnostics",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Find competing route prefixes and unexpected more-specific routes among explicitly labeled overlay networks, with optional Linux iproute2 JSON inventory. Inputs: Expected overlay prefix ownership and actual route entries with interface/table/metric. Outputs: Competing routes, more-specific override candidates and missing expected routes. Limits: Static diagnostic only; Linux policy routing rules and actual kernel route decisions may differ. No route modification, packet capture or remote access. Live collection reads all route tables via fixed ip commands.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

@@ -1,0 +1,23 @@
+{
+  "expected": [
+    {
+      "owner": "overlay-a",
+      "prefix": "192.0.2.0/24",
+      "interface": "tun-a"
+    }
+  ],
+  "routes": [
+    {
+      "prefix": "192.0.2.0/24",
+      "interface": "tun-a",
+      "table": "main",
+      "metric": 100
+    },
+    {
+      "prefix": "192.0.2.128/25",
+      "interface": "tun-b",
+      "table": "main",
+      "metric": 50
+    }
+  ]
+}

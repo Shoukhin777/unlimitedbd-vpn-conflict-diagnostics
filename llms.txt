@@ -1,0 +1,18 @@
+# UnlimitedBD VPN Conflict Diagnostics
+
+> Find competing route prefixes and unexpected more-specific routes among explicitly labeled overlay networks, with optional Linux iproute2 JSON inventory.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Expected overlay prefix ownership and actual route entries with interface/table/metric.
+
+Outputs: Competing routes, more-specific override candidates and missing expected routes.
+
+Limits: Static diagnostic only; Linux policy routing rules and actual kernel route decisions may differ. No route modification, packet capture or remote access. Live collection reads all route tables via fixed ip commands.
